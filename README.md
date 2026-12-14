@@ -1,68 +1,35 @@
-# Job Card Maker — Easy CV BD | জব কার্ড মেকার বাংলাদেশ
+# Job Card Calculator — ডিউটি ও ওভারটাইম হিসাব খাতা
 
-**Job card / employee ID card maker for Bangladesh.** Design a professional job ID card online with Easy CV BD — employee photo, name, designation and company details — then download/print. Public demo and guide only; no source code, no copied site code.
+খাতা-কলমে ডিউটি লিখে মাস শেষে হিসাব মেলাতে গিয়ে ভুল হওয়া খুবই স্বাভাবিক। Easy CV BD-এর অনলাইন **job card calculator**-এ প্রতিদিনের Time In–Time Out দিলেই general duty, overtime (OT), ছুটি ও মোট আয়ের হিসাব স্বয়ংক্রিয়ভাবে তৈরি হয় — গার্মেন্টস, ফ্যাক্টরি, সিকিউরিটি সার্ভিস ও shifting duty-র কর্মীদের জন্য বিশেষভাবে উপযোগী।
 
-**বাংলাদেশের জন্য জব কার্ড / কর্মী আইডি কার্ড মেকার।** Easy CV BD দিয়ে কর্মীর ছবি, নাম, পদবি ও কোম্পানির বিবরণসহ প্রফেশনাল জব আইডি কার্ড অনলাইনে ডিজাইন করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[ডিউটির হিসাব শুরু করুন](https://easycvbd.com/tools/job_card.php)**
 
-## Live tool / লাইভ টুল
+## প্রতিদিনের এন্ট্রিতে যা থাকে
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/tools/job_card.php**
+- **তারিখ ও shift category** — Day, Night, Offday, Night Off, CL, PL ও SL
+- **Time In / Time Out** — প্রবেশ ও বের হওয়ার সময় থেকে মোট ঘণ্টা হিসাব
+- **সাপ্তাহিক ছুটির ডিউটি** — holiday-তে কাজ করলে আলাদাভাবে চিহ্নিত করা যায়
+- **অতিরিক্ত ডিউটি (Additional Duty)** — পুরো সময়টাই OT হিসেবে ধরার অপশন
+- **Lunch minus সেটিং** — কোম্পানির নিয়ম অনুযায়ী বিরতির সময় বাদ দেওয়া যায়
 
-Related existing repo / সম্পর্কিত বিদ্যমান রিপো: https://github.com/easycvbd/job-card-maker-calculator
+## মাসের সারসংক্ষেপ এক নজরে
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+Total hours, general duty, overtime, OT days, holiday duty, night count, offday, CL/PL/SL ছুটি (মাস ও বছর অনুযায়ী) এবং **মোট আয় (Earn Total)** — সব dashboard-এ দেখা যায়। তারিখ অনুযায়ী টেবিলে প্রতিটি এন্ট্রি edit বা delete করা যায়, আর মাস শেষে **Excel download** কিংবা **PDF / print** করে রেকর্ড রাখা যায়। মোবাইলে Install App করে দ্রুত খোলা যায়।
 
-## Features (English)
+## কীভাবে ব্যবহার করবেন
 
-- Employee job ID card design online
-- Photo, name, designation, ID and company fields
-- For office, factory, school and organization staff
-- Live preview of the card
-- Download/print-ready card
-- Works on mobile and computer
+1. Login বা register করে নিজের dashboard খুলুন।
+2. প্রতিদিন তারিখ, shift ও Time In–Out দিয়ে entry save করুন।
+3. মাসের সারসংক্ষেপ দেখে Excel/PDF download করুন।
 
-## ফিচারসমূহ (বাংলা)
+## সাধারণ প্রশ্ন
 
-- কর্মীর জব আইডি কার্ড অনলাইনে ডিজাইন
-- ছবি, নাম, পদবি, আইডি ও কোম্পানির ফিল্ড
-- অফিস, কারখানা, স্কুল ও প্রতিষ্ঠানের কর্মীদের জন্য
-- কার্ডের লাইভ প্রিভিউ
-- ডাউনলোড/প্রিন্ট-রেডি কার্ড
-- মোবাইল ও কম্পিউটারে চলে
+**Night shift-এর হিসাব কীভাবে হয়?**
+নির্দিষ্ট সময় পর্যন্ত general duty ধরে বাকিটা overtime হিসেবে গণনা হয় — কোম্পানির নিয়ম অনুযায়ী সেটিং মিলিয়ে নিন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+**ছুটির দিনে ডিউটি করলে?**
+Weekly holiday অপশনটি বেছে দিলে সেই দিনের হিসাব holiday duty হিসেবে আলাদা দেখায়।
 
-1. Open the live job card maker. / লাইভ জব কার্ড মেকার খুলুন।
-2. Enter employee and company details with photo. / ছবিসহ কর্মী ও কোম্পানির তথ্য দিন।
-3. Preview the ID card. / আইডি কার্ড প্রিভিউ দেখুন।
-4. Download and print. / ডাউনলোড করে প্রিন্ট করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-job card maker, employee id card maker bangladesh, id card design online, staff id card bd, জব কার্ড মেকার, কর্মী আইডি কার্ড তৈরি, আইডি কার্ড ডিজাইন, অফিস আইডি কার্ড, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Who can use the job card maker?** Offices, factories, schools and organizations making staff ID cards.
-
-**Can I add a photo?** Yes, employee photo is part of the card.
-
-**Can I print it?** Yes, download and print the card.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**জব কার্ড মেকার কারা ব্যবহার করতে পারবে?** কর্মীদের আইডি কার্ড তৈরি করা অফিস, কারখানা, স্কুল ও প্রতিষ্ঠান।
-
-**ছবি যোগ করা যাবে কি?** হ্যাঁ, কর্মীর ছবি কার্ডের অংশ।
-
-**প্রিন্ট করা যাবে কি?** হ্যাঁ, কার্ড ডাউনলোড করে প্রিন্ট করুন।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — CV, job tools ও career সেবা: [easycvbd.com](https://easycvbd.com/)*
